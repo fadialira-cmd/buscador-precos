@@ -1,16 +1,16 @@
-11/12 02:52 | garrafa térmica inox | 0 ofertas
+11/12 20:28 | garrafa térmica inox | 0 ofertas
     erro: Mercado Livre: API do ML pediu autenticação: preencha ML_ACCESS_TOKEN no .env
-11/12 02:52 | air fryer | 0 ofertas
+11/12 20:28 | air fryer | 0 ofertas
     erro: Mercado Livre: API do ML pediu autenticação: preencha ML_ACCESS_TOKEN no .env
-11/12 02:52 | mixer de mão | 0 ofertas
+11/12 20:28 | mixer de mão | 0 ofertas
     erro: Mercado Livre: API do ML pediu autenticação: preencha ML_ACCESS_TOKEN no .env
-11/12 02:52 | kit organizador de gaveta | 0 ofertas
+11/12 20:28 | kit organizador de gaveta | 0 ofertas
     erro: Mercado Livre: API do ML pediu autenticação: preencha ML_ACCESS_TOKEN no .env
-11/12 02:52 | luminária de mesa led | 0 ofertas
+11/12 20:28 | luminária de mesa led | 0 ofertas
     erro: Mercado Livre: API do ML pediu autenticação: preencha ML_ACCESS_TOKEN no .env
-11/12 02:52 | umidificador de ar | 0 ofertas
+11/12 20:28 | umidificador de ar | 0 ofertas
     erro: Mercado Livre: API do ML pediu autenticação: preencha ML_ACCESS_TOKEN no .env
-11/12 02:52 | copo térmico com tampa | 0 ofertas
+11/12 20:28 | copo térmico com tampa | 0 ofertas
     erro: Mercado Livre: API do ML pediu autenticação: preencha ML_ACCESS_TOKEN no .env
-11/12 02:52 | massageador elétrico | 0 ofertas
+11/12 20:28 | massageador elétrico | 0 ofertas
     erro: Mercado Livre: API do ML pediu autenticação: preencha ML_ACCESS_TOKEN no .env
